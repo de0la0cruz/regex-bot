@@ -1,0 +1,20 @@
+{
+  "schema": "gbotar0.rhizome-bridge/v1",
+  "app": "regex-bot",
+  "bot": "REGEX (GbotR1)",
+  "visibility": "public",
+  "repo": "https://github.com/de0la0cruz/regex-bot",
+  "ledger_id": "regex-ledger-1",
+  "double_ledger": true,
+  "merged_history": false,
+  "links": [
+    {"name": "GbotAR0", "role": "rhizomic-hub", "repo": "https://github.com/de0la0cruz/GbotAR0", "subapp": "apps/regex"},
+    {"name": "Chaucer", "role": "playable-app-archive", "repo": "https://github.com/de0la0cruz/chaucer-archive"},
+    {"name": "AGNG2", "role": "private-corpus-pointer", "repo": "https://github.com/de0la0cruz/agng2-maintainer", "private_boundary": true}
+  ],
+  "ollama": {
+    "endpoint": "http://127.0.0.1:11434",
+    "discerner": "http://127.0.0.1:8795/discern",
+    "launcher": "./run.exe"
+  }
+}
