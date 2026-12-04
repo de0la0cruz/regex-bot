@@ -7,3 +7,4 @@
 - [ ] **T-05:** Spawn parallel podcast agent for YouTube Podcasts, Spotify, and Apple Podcasts (`What Is Atheology: 333 Rhizomes of a Philosophy`).
 - [ ] **T-06:** Post all 333 episodes across Facebook, both Instagrams, X, Bluesky, Threads, YouTube, and 3 podcasts; record every permalink and unposted reason in `POSTING_DASHBOARD.html`.
 - [ ] **T-07:** Clear `@edgar.dela.cruz` Instagram device-approval prompt and resolve episode 040 X credit-reply text.
+- [ ] **T-08:** Route all new 333-video and French/English podcast voice generation through ElevenLabs AI (Creator subscription) via Chrome in parallel via spawned worker.

@@ -6,3 +6,4 @@
 - **Standard:** PhD level and beyond; eight-language rotation (French/Stendhal, German/Nietzsche, Latin, Spanish/Borges+owner, English, Portuguese, Greek/Sappho+Sophocles, Italian/Dante+Leopardi+Cavalcanti); alternating posh sardonic UK voices (Arbor odd / Vale even); bilingual captions + English transcript translation.
 - **Posting scope (2026-12-03):** Facebook, both Instagrams, X, Bluesky, Threads, YouTube, plus 3 podcast channels (YouTube Podcasts, Spotify, Apple Podcasts).
 - **State snapshot (2026-12-03):** 333/333 essays written, 96/333 videos verified, 40 distinct episodes published (81 verified posts in `PUBLICATION_MANIFEST.v115.json`).
+- **Voice engine (2026-12-03):** ElevenLabs AI (Creator-level subscription) through Chrome using female/male voices in French or English as specified for all new videos and podcasts moving forward (supersedes ChatGPT app UK voices for new audio).
