@@ -7,3 +7,4 @@
 - **Posting scope (2026-12-03):** Facebook, both Instagrams, X, Bluesky, Threads, YouTube, plus 3 podcast channels (YouTube Podcasts, Spotify, Apple Podcasts).
 - **State snapshot (2026-12-03):** 333/333 essays written, 96/333 videos verified, 40 distinct episodes published (81 verified posts in `PUBLICATION_MANIFEST.v115.json`).
 - **Voice engine (2026-12-03):** ElevenLabs AI (Creator-level subscription) through Chrome using female/male voices in French or English as specified for all new videos and podcasts moving forward (supersedes ChatGPT app UK voices for new audio).
+- **Control-room schematic (2026-12-03):** Owner approved the Cloudflare Durable Objects + Agents SDK schematic with the additive improvements (group facets, `/topology` view, registry as single source of truth, `LAST_EDGE.json` resume stamp, one locked domain, Cloudflare Access later). REGEX's slice is its registry entry and `/app/regex-bot` page.
